@@ -1,0 +1,68 @@
+
+{
+  "games": [
+    {
+      "id": "1",
+      "name": "Item A",
+      "price": 10000,
+      "memory": "16GB",
+      "category": "FPS"
+    },
+    {
+      "id": "2",
+      "name": "Item B",
+      "price": 20000,
+      "memory": "32GB",
+      "category": "RPG"
+    },
+    {
+      "id": "3",
+      "name": "Item C",
+      "price": 15000,
+      "memory": "24GB",
+      "category": "Action"
+    },
+    {
+      "id": "4",
+      "name": "Item D",
+      "price": 30000,
+      "memory": "64GB",
+      "category": "RPG"
+    },
+    {
+      "id": "5",
+      "name": "Item E",
+      "price": 5000,
+      "memory": "8GB",
+      "category": "FPS"
+    },
+    {
+      "id": "6",
+      "name": "Item F",
+      "price": 25000,
+      "memory": "32GB",
+      "category": "Arcade"
+    },
+    {
+      "id": "7",
+      "name": "Item G",
+      "price": 12000,
+      "memory": "16GB",
+      "category": "RPG"
+    },
+    {
+      "id": "8",
+      "name": "Item H",
+      "price": 18000,
+      "memory": "24GB",
+      "category": "Simulator"
+    },
+    {
+      "id": "9",
+      "name": "Item I",
+      "price": 22000,
+      "memory": "48GB",
+      "category": "Sports"
+    }
+  ]
+}
